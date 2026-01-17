@@ -4,7 +4,7 @@
 
 **`Desenvolvedor Front-End`**
 
-Meu nome é João Paulo Fonseca de Araújo, tenho 25 anos e sou do Rio de Janeiro. Atualmente, estou cursando Engenharia de Computação no Instituto Infnet, onde venho desenvolvendo uma base sólida em lógica de programação, estruturas de dados, redes e sistemas computacionais.
+Meu nome é João Paulo Fonseca de Araújo, tenho 26 anos e sou do Rio de Janeiro. Atualmente, estou cursando Engenharia de Computação no Instituto Infnet, onde venho desenvolvendo uma base sólida em lógica de programação, estruturas de dados, redes e sistemas computacionais.
 
 Tenho grande interesse por tecnologia e sou motivado pela busca por soluções eficientes para problemas reais do dia a dia. Estou em constante aprendizado e busco evoluir tanto em habilidades técnicas quanto em boas práticas de desenvolvimento.
 
